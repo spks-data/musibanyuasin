@@ -1,0 +1,1 @@
+var json_pabrik_5 = {"type":"FeatureCollection","name":"pabrik_5","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[{"type":"Feature","properties":{"id":null,"kabupaten":"MUSI BANYUASIN","perusahaan":"PT PINAGO UTAMA Tbk"},"geometry":{"type":"Point","coordinates":[103.566150919010227,-2.737734162366172]}}]}
